@@ -13,6 +13,7 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 Name: Dineeesh A
+Reg No: 26015651
 
 ```python
 a = int(input("Enter an integer: "))
