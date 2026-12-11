@@ -1,5 +1,9 @@
 # Datatypes-Character Literal in Python
 
+Name: Dineeesh A
+
+Reg No: 26015651
+
 ## 🎯 Aim
 To write a Python program that prints the characters `'T'` and `'a'` using character literals.
 
