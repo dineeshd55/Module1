@@ -1,7 +1,7 @@
 
 # Ex 1:Datatypes-Boolean Expression Evaluation in Python
 
-Name: Dineeesh A
+Name: Dineesh A
 
 Reg No: 26015651
 

@@ -13,7 +13,7 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
-Name: Dineeesh A
+Name: Dineesh A
 
 Reg No: 26015651
 

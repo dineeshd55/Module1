@@ -1,6 +1,6 @@
 # 🧮 Datatypes-Complex Number Creation in Python
 
-Name: Dineeesh A
+Name: Dineesh A
 
 Reg No: 26015651
 

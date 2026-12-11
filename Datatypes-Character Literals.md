@@ -1,6 +1,6 @@
 # Datatypes-Character Literal in Python
 
-Name: Dineeesh A
+Name: Dineesh A
 
 Reg No: 26015651
 
