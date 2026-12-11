@@ -15,9 +15,6 @@ To write a Python program that reads two integers, creates a complex number usin
 5. Print the real part of `x` using `x.real`.
 6. Print the imaginary part of `x` using `x.imag`.
 
-## Explanation
-A complex number has a real part and an imaginary part. The `complex(real, imag)` function creates one, and Python writes its imaginary component with the suffix `j`. The `.real` and `.imag` attributes return the two components as floating-point values.
-
 ## 💻 Program
 ```python
 a = int(input("Enter the real part (integer): "))
