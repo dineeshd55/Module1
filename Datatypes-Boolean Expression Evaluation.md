@@ -18,9 +18,6 @@ To write a Python program that evaluates and prints the results of boolean and a
 7. Print the value of `c` with the label "c:".
 8. Print the value of `d` with the label "d:".
 
-## Explanation
-`True` and `False` are Python's Boolean values, and `==` checks whether two values are equal. In Python, `True` behaves like `1` and `False` like `0` in arithmetic, so adding them produces integer results.
-
 ## 💻 Program
 ```python
 a = (0 == True)
