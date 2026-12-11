@@ -12,7 +12,9 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+
 Name: Dineeesh A
+
 Reg No: 26015651
 
 ```python
